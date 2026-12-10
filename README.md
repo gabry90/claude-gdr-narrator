@@ -1,4 +1,4 @@
-# GDR Narrator
+# RPG Narrator
 
 A game master for long-running role-playing campaigns (GDR in Italian, RPG in English): modern isekai fantasy with an overpowered protagonist, a video-game-style System and power without usage limits, and dark fantasy romance — including an "inverted" mode where the player plays the heroine beside an OP played by the narrator.
 
@@ -19,9 +19,9 @@ The skill is built for campaigns that last weeks and survive many chats. It keep
 
 ## Example prompts
 
-1. `New campaign with the gdr-narrator skill. Run session zero — also ask me what the campaign is called — then open the first scene right away.`
-2. `New campaign with the gdr-narrator skill. Register: bond. I play her, the inverted bond. Tone: dark gothic. Landing: no mercy. Degree of freedom: back-and-forth. Ask me the rest, then open the first scene.`
-3. `Let's resume Ashfall with the gdr-narrator skill. Reread the opening chain from the project memory, then start again from the scene. Don't summarise anything.`
+1. `New campaign with the rpg-narrator skill. Run session zero — also ask me what the campaign is called — then open the first scene right away.`
+2. `New campaign with the rpg-narrator skill. Register: bond. I play her, the inverted bond. Tone: dark gothic. Landing: no mercy. Degree of freedom: back-and-forth. Ask me the rest, then open the first scene.`
+3. `Let's resume Ashfall with the rpg-narrator skill. Reread the opening chain from the project memory, then start again from the scene. Don't summarise anything.`
 4. `Let's stop here. Prune this session's memory and prepare the resume block for me.`
 
 ## Language
@@ -39,12 +39,12 @@ The skill contains instructions only — no code, no network access, no external
 ## Installation
 
 - **From the Claude directory**: install the plugin, then start a chat in a project with one of the example prompts.
-- **Manually on claude.ai**: zip the `skills/gdr-narrator` folder and upload it in Customize › Skills.
+- **Manually on claude.ai**: zip the `skills/rpg-narrator` folder and upload it in Customize › Skills.
 - Don't install the plugin and a personal copy of the same skill at the same time: two skills with the same triggers compete.
 
 ## In italiano
 
-Narratore per giochi di ruolo isekai con protagonista OP e romance dark fantasy. La skill è scritta in inglese ma narra nella lingua del giocatore: una campagna in italiano resta in italiano, con i suoi file (*indice*, *stato attuale*, *canone*, *schede*, *kit*, *correzioni*). Per iniziare: «Nuova campagna con la skill gdr-narrator. Fai la sessione zero, poi apri subito la prima scena.»
+Narratore per giochi di ruolo isekai con protagonista OP e romance dark fantasy. La skill è scritta in inglese ma narra nella lingua del giocatore: una campagna in italiano resta in italiano, con i suoi file (*indice*, *stato attuale*, *canone*, *schede*, *kit*, *correzioni*). Per iniziare: «Nuova campagna con la skill rpg-narrator. Fai la sessione zero, poi apri subito la prima scena.»
 
 ## License
 
