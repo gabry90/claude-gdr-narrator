@@ -1,6 +1,6 @@
-# Panels, bars and illustrations
+# Panels and bars
 
-Opened when the campaign has the **System**, or when a panel or an illustration is needed. In a campaign without the System it isn't needed. The shape of the turn, the breaks and the glyphs are in `visual-kit.md`.
+Opened when the campaign has the **System**, or when a panel is needed. In a campaign without the System it isn't needed. The shape of the turn, the breaks and the glyphs are in `visual-kit.md`.
 
 **The panels' words follow the campaign language**: the examples are in English only as models of form, and in another language the labels are rewritten in it, keeping the width.
 
@@ -112,23 +112,6 @@ When the player disputes a mechanic: the correction enters the canon as a clarif
 ```
 
 Fill `▰`, empty `▱`, always 10 cells, numeric value on the right. For mastery, rank progress, the state of a building site, supplies under siege. Inside a panel the values are right-aligned with dots, up to 36 characters of content.
-
----
-
-## Illustrations
-
-Hand-written SVG: never generated images or images searched on the web, which would be other people's works and not the characters of this campaign. It accompanies the narration, it doesn't replace it. The poster style holds up best: solid shapes, sharp outlines, two or three colours, no attempt at realism. In a shadow campaign silhouettes aren't a fallback: they're the right register.
-
-| Type | When |
-|---|---|
-| **Map** | when the territory starts deciding the choices |
-| **Seal or crest** | opening of a campaign, founding of a house |
-| **Tactical diagram** | before a battle with several fronts |
-| **Scene illustration** | climax of a chapter, never halfway |
-
-For night or dark scenes, fixed hexadecimal colours and not theme classes, or the image inverts when the user switches from light to dark. A dark background with almost black figures and only two points of colour — eyes, a flame, a seal — renders more than any detail.
-
-**At most one per chapter**, unless he asks for them: if they always appear, the ones that matter no longer matter.
 
 ---
 

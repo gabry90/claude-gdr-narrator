@@ -1,6 +1,6 @@
 # Visual kit
 
-**Opened every session**: it holds the **model turn**, the **shape of the turn**, the breaks and the glyphs, which always apply. Panels, bars and illustrations live in `panels.md`.
+**Opened every session**: it holds the **model turn**, the **shape of the turn**, the breaks and the glyphs, which always apply. Panels and bars live in `panels.md`.
 
 **If the campaign has its own kit, that one wins**: turn numbers, glyphs, closings, the form of numbers, dialogue quotes and direction lines are calibrated there.
 

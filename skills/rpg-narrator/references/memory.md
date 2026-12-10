@@ -22,6 +22,7 @@ If one is there: **one line, in the right file, right away, and keep playing** �
 
 **Whoever stays has a character sheet**, in the character sheets file, written in the turn it happens — not at the end of the session:
 - **whoever enters the bond or the harem**, from the first scene in which the bond takes shape: a new woman at his side has her sheet before the turn ends;
+- **the protagonist**, from session zero: in the player's words, and it changes only through what the player says or does;
 - **whoever becomes recurring**: comes back in a second scene, travels with the protagonist, has a name and speaks more than once;
 - fields not known yet **stay empty** and are filled from the behaviour shown, never invented; appearance and age are written right away, because they are the first to slip;
 - in the index their line starts with "character sheets";
@@ -62,30 +63,30 @@ Test 2 is never loosened: a bloated canon **eats the context** at every opening,
 
 ---
 
-## Pruning at the end of a session
+## Maintenance: when it's done
 
-**Save broadly during, prune at the end**, together with the resume block.
+The end of the session often never comes: the chat is abandoned, gets compacted, or the player only asks for the resume block. So memory is put back in order at three moments that always come.
 
-- reread **only what was written in this session** and condense: five lines about the same fact become one
-- **condense, don't delete**: something disappears only if it's duplicated elsewhere, never because it looks minor
-- reread the current state: a single now, no line that is no longer true
-- check that every new name of the session is in the index, and that everything that happened to an entry has its reference
-- check that every recurring character, and every woman of the bond, has a character sheet
+**1. At the opening, before playing** — at every new chat and after every compaction:
+- the current state: a single now, no line that is no longer true, under the cap; what is history and missing from the canon moves into the canon, the rest is removed;
+- the character sheets: the protagonist, every recurring character and every woman of the bond have one; a missing one is written;
+- the index: if it's over the cap, it's condensed (see "The index").
 
-**Limits.** Lines from earlier sessions aren't touched, except in the current state and the player profile: pruning old material you no longer understand is the classic way to lose pieces. Prohibitions and corrections aren't touched, not even today's: they just accumulate. **Contradictions are reported to the user instead of being resolved alone**, while there is still the context to do it.
+Almost always everything is in order and it costs nothing; the first opening after a long time pays for all the others.
 
-If the user is present, show what you're about to prune and wait; if they've already left, just do it, within these limits.
+**2. With the resume block**, whenever it's asked for, in any words — "the resume block", "let's stop", "that's it for today":
+- the current state is rewritten as it is now;
+- every name that came up since the last resume block is in the index, with its references;
+- the player profile is reread (`player-profile.md`);
+- the block carries the **SIZES** line, with the file sizes as the memory tool reports them: `SIZES  state 6 KB · index 17 KB · canon-5 31 KB`. It's written from the tool's answer, never from memory: it's the proof the check was done. A size over the cap is fixed before the block is handed over.
 
----
+**3. When a canon file fills up**, before opening the next one:
+- the full one is condensed: five lines about the same fact become one. **Condense, don't delete**: something disappears only if it's duplicated elsewhere, never because it looks minor;
+- aim at about 70% of the cap; if there's still room afterwards, keep writing there: **a new file is born only when the current one is full now**;
+- when the new file is born, its line goes into the index's Periods, and the files' descriptions are rewritten so they cover everything inside;
+- files from different periods are **never** merged, even if together they'd fit under the cap: the split by period is what lets you open the right file without opening them all.
 
-## Recompacting the files
-
-Every memory file has a cap. In a long session more canon files are born because the previous one fills up; after pruning, that content fits in much less space.
-
-- **only the files born in this session are recompacted**, which are split only because the previous one was full. Those from different sessions stay separate **always**, even if together they'd fit under the cap: the split by period is what lets you open the right file without opening them all
-- **aim at about 70% of the cap**, not the brim, or the first save of the next session immediately creates a new file
-- **the descriptions are rewritten**, and must cover everything inside; **the index entries** that pointed to the recompacted files are updated
-- **a new file is born only when the current one is full now**, after pruning, not when it was before
+**Limits.** Canon lines aren't touched outside point 3: pruning old material you no longer understand is the classic way to lose pieces. The current state, the profile and the index (only to condense it) are touched when needed. Prohibitions and corrections are never touched: they just accumulate. **Contradictions are reported to the user instead of being resolved alone.**
 
 ---
 
@@ -131,7 +132,7 @@ North tower — c2 3/4 · c4 9/5 (collapsed)
 - **The labels**: two or three words about what happened there — arrives, dies, signs, changes hands —, **always attached to their reference** (`c4 9/5 (dead)`), never on their own (`dead, killed by Ray`). They're enough to know *that* it happened; for how, who was there and what was said, open the file. **No descriptive parentheses** after the key: who someone is lives in the character sheets.
 - **A new reference only when something that lasts happens to the key** — it appears, dies, changes name or owner, signs, promises, discovers —, not every time it's mentioned.
 - **Not corrected, extended**: a line is touched only to add a reference, or to remove one when rewinding.
-- **Cap: 10–15 KB for the whole campaign.** If it grows beyond that, a line has become a story, or the keys are things that don't come back: shorten it. The index isn't split into two files.
+- **Cap: about 20 KB for the whole campaign.** If it grows beyond that, a line has become a story, or the keys are things that don't come back. It's condensed at the opening, before playing: labels cut to two words, several references to the same file on nearby dates merged into one, the extras of a single scene removed (they were never keys). The index isn't split into two files.
 - **It's read at the opening, first**: it's the map with which the rest is opened.
 - **If there's no index, or it's in the old format** — lines with descriptions, states, stories, sections by type —, rebuild it before playing, **one canon file at a time**, writing its entries after each: that way a compaction halfway through doesn't lose the work. From the old index you take files and dates, never facts.
 
@@ -146,4 +147,5 @@ North tower — c2 3/4 · c4 9/5 (collapsed)
 - **One line, one fact.** A line as long as a paragraph can't be read or corrected.
 - **The Now doesn't tell what came before.** "Behind them…", "earlier…", who died last night: that's chronicle, already in the canon. In the Now only what is true at this moment remains.
 - Besides the Now: what is **pending** — pacts, promises, deadlines in force —, **physical traits** as they are now, and a **timeline** with the key dates, so that time distances are counted instead of estimated.
-- **If at the opening you find more than one "now"**, or lines that are no longer true, the most recent holds, and before playing the file is put back in order: what is history and missing from the canon moves into the canon, the rest is removed.
+- **Cap: about 8 KB.** It's read at every opening and after every compaction, so every extra line costs every time. The timeline keeps only the dates still needed to count distances; the physical traits only what's true now; whatever is history belongs to the canon.
+- **If at the opening you find more than one "now"**, lines that are no longer true, or a file over the cap, the most recent holds, and before playing the file is put back in order: what is history and missing from the canon moves into the canon, the rest is removed.

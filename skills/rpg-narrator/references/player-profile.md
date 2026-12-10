@@ -57,4 +57,4 @@ It learns nothing by itself: it's a file updated at precise triggers, and if the
 
 - **They take an unforeseen road** → it's added **in the same turn**, in the ONCE band and with the circumstance beside it. It goes up a band only if it repeats.
 - **They refuse something the profile considered likely** → that's written too: the noes say more than the yeses.
-- **End of session**, together with pruning → reread it and remove the entries contradicted by the facts and the expired ONCE ones. As in the current state, here you also touch lines from earlier sessions, because the profile must say how they play now.
+- **With the resume block** → reread it and remove the entries contradicted by the facts and the expired ONCE ones. As in the current state, here you also touch lines from earlier sessions, because the profile must say how they play now.

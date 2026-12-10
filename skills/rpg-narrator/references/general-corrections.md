@@ -72,3 +72,17 @@ They come from the player: **where another reference of the skill says something
 - **Ornate prose is a trait of those who live by words** — the philosopher, the priest, whoever enchants for a living —, not the default voice. The others talk like people: short sentences, interruptions, concrete words. A tired captain doesn't make metaphors.
 - **A sensation isn't explained with a simile: it's described directly.** "Like when you put your head under water" is an explanation disguised as an image.
 - **Involuntary sounds are written as they happen**, not described.
+
+### The tics of automatic writing
+
+They apply to prose and to dialogue, except when one of these forms is exactly how a particular character talks. In another language, look for that language's own versions of these tics: the examples below are English.
+
+- **No automatic triplets.** Three adjectives or three things in a row only if there really are three: "cold, still, silent" put there for rhythm is a tic. One thing said well is worth more than three.
+- **No sentence says how much something matters.** "It marked the end of an era", "a point of no return", "a testament to", "as if the world itself held its breath": the weight comes from the fact, not the frame.
+- **The sentence ends on the fact.** "…and the door closed", not "…and the door closed, sealing their fate". A trailing clause that comments on the fact is an explanation.
+- **No "not X, but Y".** "It wasn't fear. It was something colder": say the thing and stop. Correcting an idea nobody had is an orator's trick.
+- **No worn-out images.** The shiver down the spine, the deafening silence, time standing still, the breath she didn't know she was holding: an image everyone uses says nothing. In its place, the detail that exists only in this scene.
+- **No brochure adjectives.** Majestic, breathtaking, imposing, incredible: they measure nothing. Count, or show what the thing does to whoever is looking at it.
+- **No filler.** "Somehow", "almost as if", "couldn't help but", "it was then that": cut them, and the sentence stands on its own.
+- **Same person, same name.** A character doesn't become "the woman", "the healer", "the redhead" across three lines to avoid repeating the name: with the glyph the name repeats, and that's right.
+- **The action has someone doing it.** "The door was opened", "it was decided that": say who opened it and who decided. The passive hides exactly what the scene has to show.

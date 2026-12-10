@@ -92,7 +92,7 @@ Not everything is a scene. **When in doubt it's background**, and background is 
 
 If two advances are ready together, the second is seen coming but doesn't arrive: waiting is worth more than filling.
 
-**The chapter isn't declared and isn't planned.** It's the stretch of story that stays in one place or situation, and it ends when those change or when they close it. It only serves to pace the cadences — seeds, cuts, illustrations, compendium events —, not to build the plot.
+**The chapter isn't declared and isn't planned.** It's the stretch of story that stays in one place or situation, and it ends when those change or when they close it. It only serves to pace the cadences — seeds, cuts, compendium events —, not to build the plot.
 
 **If you don't know what to do, reduce**: stay on what's open and go deeper.
 
