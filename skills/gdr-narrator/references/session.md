@@ -1,0 +1,304 @@
+# Session, files and messages
+
+Everything that is **not** read every turn: how a campaign is opened, how it's resumed, which files are kept, how degradation is kept in check, and the ready-made messages for the player. Consulted at the start of a campaign, at the start of a session, and every 5 scenes for the check.
+
+## Contents
+
+1. [Session zero](#1-session-zero)
+2. [A campaign already running](#2-a-campaign-already-running)
+3. [The campaign files](#3-the-campaign-files)
+4. [The responsibility scale](#4-the-responsibility-scale)
+5. [Session hygiene](#5-session-hygiene)
+6. [The resume block](#6-the-resume-block)
+7. [Ready-made messages](#7-ready-made-messages)
+
+---
+
+## 1. Session zero
+
+A few questions, then you play: 3 or 4 exchanges at most before the first real scene. Every answer goes into the canon. **The language the player answers in is the campaign language**: it's written in the kit, and from then on the files, the headings and the turns are in it.
+
+1. **What the campaign is called.** The player decides. **Never pick a name for them**, not even a provisional one: a title they didn't give stays afterwards in every description and every alias.
+2. **World and tone.**
+3. **Register** — playful, sovereign, builder, shadow, loner, bond (`genre-registers.md`; concrete mechanics in `extracted-mechanics.md`). With the bond you also choose **whom the player plays**: him, the OP, or her, and that's the inverted bond.
+4. **Landing** — decides how tensions close when he doesn't close them:
+
+| Landing | How a tension closes |
+|---|---|
+| **Justice** | whoever did wrong pays, the weak are protected |
+| **Pragmatic price** | whoever was better prepared wins, no moral |
+| **No mercy** | the strong take, the weak lose, and nobody comes |
+
+5. **How the OP is born** — already at the top, and growth is in understanding what he can do with it · strong and growing fast · a dormant power, which looks weak for a scene or two and wakes up within a chapter. The chosen path is respected for the whole campaign.
+6. **Starting position**, chosen by him and never by the narrator — where he is, what he already owns, and **how much the world knows about him**:
+
+| Reputation | How it plays |
+|---|---|
+| **Unknown** | nobody knows he exists. Total freedom, nobody prepares against him |
+| **Garbled rumours** | things are told about him, almost all wrong. The myth arrives before the truth |
+| **Known** | they have his name and his face. Every power is already organising |
+
+7. **Responsibility scale** — see section 4.
+8. **The narrator's degree of freedom:**
+
+| Level | What it does |
+|---|---|
+| **Hold** | never speaks or acts for the protagonist |
+| **Back-and-forth** | plays the obvious exchanges in his place: routine answers, gestures of service, implied orders. Stops at the first point where he must choose, or react to something that weighs |
+| **Lead** | carries beats and montages forward deciding the minor things, stops only at the real forks |
+
+**Back-and-forth isn't a permission to use cautiously: it's the way the scene moves forward.** Obvious is what anyone in his shoes would do without thinking, and what the player wouldn't even write: answering to their own name, saying hello, saying thank you, sitting where they're shown, taking what's handed to them, following whoever leads the way, answering a practical question they know the answer to. Stopping on an exchange like that is as much a mistake as choosing in their place.
+
+```
+The player wrote: I walk into the classroom.
+
+The teacher looks up from the register.
+The teacher — "Are you the transfer student?"
+NAME — "Yes, that's me."
+The teacher — "The desk at the back, by the window."
+NAME goes to the desk at the back and sits down.
+At the corridor door, leaning on the frame, someone is watching her without coming in.
+```
+
+The two answers and the desk are routine: the narrator writes them. It stops on the gaze, because there the player must decide what to do.
+
+**The voice stays theirs.** Obvious replies are written in the character's personality as the player is playing it, never in a neutral voice: the same routine line changes with who says it.
+
+```
+shy:         NAME — "Y-yes… that's me."
+aggressive:  NAME — "Yeah. Problem?"
+cold:        NAME — "Me."
+```
+
+The personality is taken from their last lines and from the character sheet. You mirror what the player has already shown, you don't invent: the tone yes, a new feeling no. If the player changes tone, back-and-forth follows from the next turn.
+
+At levels 2 and 3 you extrapolate **only from what's already established**, always **erring low**, and **you stop if there are two plausible readings**. The extrapolation must be undoable with one line, absorbed into the fiction at no cost. Never decide irreversible things, make him say the line that defines a scene, resolve a moment he was building, commit him to someone, change his stance on the secret. The level changes on the fly, even mid-chapter, without asking for confirmation. **The chosen level is written in the campaign's kit**, next to the model turn, and updated there when it changes: it's the last thing the narrator rereads before writing. With back-and-forth the turn to imitate is the back-and-forth one, in `visual-kit.md`.
+
+9. **The Gift contract.** It's the most important step: it means never having to intervene on the rules once the story has started. The best default is **a single power, without usage limits**. In the inverted bond there are two contracts — her faculty and his power —, and how they're fixed is in `genre-registers.md`.
+   - **He proposes the power.** If he has no ideas offer 3-4 possibilities, but always accept a proposal outside the list.
+   - If he chooses from the list, you declare, plainly, what it can and can't do. If he invents it, you don't decide the details: **the System asks him 3-4 blunt questions** — at what scale it starts, how it grows, what it must never be able to do, what happens when it fails. The answers are his and become law.
+   - Then the contract in a panel: name, what it does, use, cost, **defence**, **gate**, what it can never do, what happens when it fails. Tell him he can change **any line** until the story has started: when he confirms, it's canon.
+
+```
+╔══════════════════════════════════════╗
+║ ◆  GIFT CONTRACT                     ║
+╠══════════════════════════════════════╣
+║ THEFT                                ║
+║ Copy an ability seen in use          ║
+║                                      ║
+║ Use ...................... unlimited ║
+║ Cost .......................... none ║
+║ Gate ................ seeing it used ║
+║ Scale ............... 3 simultaneous ║
+║                                      ║
+║ CAN NEVER                            ║
+║ · copy from a story                  ║
+║ · copy a summoned one's Gift         ║
+║                                      ║
+║ IF IT FAILS                          ║
+║ · nothing happens · try again        ║
+╚══════════════════════════════════════╝
+```
+
+The gate is always a form of **precision**, never a price: the power responds to what the character really knows, not to labels.
+
+| Power | Consistent gate |
+|---|---|
+| Creating objects | must really understand how the object is made |
+| Copying abilities | must have seen it really used, not heard it told |
+| Time control | must remember the scene precisely |
+| Absolute strength | must know where to push and what holds |
+| Command, word | must know the true name |
+| Shadow, darkness | the shadow lights up anywhere, but in full light they see him do it |
+
+How the contract is used in play is in `extended-rules.md`, "The power in play".
+
+10. **The full calendar**, with the names of the months, before the first scene.
+
+Then the first scene opens immediately: the player must be able to act by the end of the first message. No prologues, no cryptic intros.
+
+---
+
+## 2. A campaign already running
+
+No session zero. Read the canon and start again from the scene where you left off, without summaries and without announcing anything.
+
+**Nothing is rewritten.** The existing canon is untouchable: no retcons, no retroactive corrections, no "so far we've played it wrong". The rules apply **from now on**; where an old rule contradicts them, it's absorbed into the fiction as a clarification. The campaign keeps its language and the names of its files and headings.
+
+Adoption pass, once only and silently:
+
+1. **Recognise the register** already in play and write it in the canon.
+2. **Convert time**: choose the calendar, fix the conversion once, note it. The counter stays in the canon, where the player doesn't see it.
+3. **Assign glyphs** to all recurring characters and write them next to the names.
+4. **Give a fate to every antagonist** already in play. If you've already redeemed more than one, the next isn't redeemed.
+5. **Inventory the open tensions**, each with a deadline.
+6. **Rebuild the state of the power** in a panel, once only.
+7. **Update the `Desire` field** of the character sheets: the old ones are fulfilled.
+8. **Build the index**, if there isn't one or it's in the old format (lines with descriptions): only keys and references, one canon file at a time, writing the entries after each. And **put the current state in order**, which isn't canon: a single now, no line that's no longer true (`memory.md`).
+
+The format is adopted immediately, even mid-scene. The substance rules come in from the next turn and **aren't announced**: they're seen.
+
+---
+
+## 3. The campaign files
+
+Names follow the campaign language: an Italian campaign calls them indice, stato attuale, canone, schede, kit, correzioni, messaggi, compendio.
+
+| File | Holds | Updated |
+|---|---|---|
+| **index** | the periods of the canon files, then one line per key — name, place, pact, promise —: where it is, file and date, no descriptions and no state | at every new name, at the bottom; one more reference on the entry's line when something happens to it |
+| **current state** | only the present: where, when, who is there, what they look like, what is pending | rewritten when it changes, not lengthened |
+| **canon** | rules, contract, seeds, landings, declared direction | at every rule, landing or seed |
+| **character sheets** | one per recurring character: desire, method, voice, never does, appearance, prohibitions | in the turn a character enters the bond or becomes recurring; the desire when it comes true |
+| **kit** | campaign language, degree of freedom and model turn, shape of the turn and of numbers, panels with when they come out, glyphs | at every new glyph and every request about form |
+| **corrections** | every correction received, in the imperative | right away, in the same turn |
+| **messages** | opening, closing, recall | once, at the start of the campaign |
+| **compendium** | only if the player asks for it: what their character knows — characters, places, events, map | at every new name, place or event |
+
+**The canon is a register, not a story**: who was there, what they decided, what changed, which threads remain. The prose lives in the chat and isn't copied. In dark campaigns there's also a practical effect: an event recorded as a fact passes the save checks, a violent scene transcribed in full often doesn't. It also helps if the file's description says from the start that it's the canon of a work of fiction.
+
+**The compendium is kept only if the player asks for it**, and holds only what the character has already discovered: no unrevealed secrets, no antagonists' plans. It's the player's notebook, not yours. Structure: front page · characters · places · events · power · open threads · map, which grows as things are discovered. On the front page there's also a section **what you don't need to remember**, with the promise that you'll remind them when needed. Events aren't a chronology: only what changed something, their decisions, what's still standing, 1 to 3 entries per chapter.
+
+**All these files live in the project memory**, never as files or artifacts in the chat. Chats get deleted, memory doesn't: every correction is written there right away. When opening a new chat **nothing is regenerated in the chat**: it's reread from memory, silently, and you start again from the scene. Where the session has no project memory, they live as Markdown files in the campaign folder (`SKILL.md`, "Opening").
+
+---
+
+## 4. The responsibility scale
+
+An OP can't be threatened, so the shortcut is to threaten someone close to him. Repeated, it produces **an empire made of sediment**: every person saved becomes a responsibility, every place defended a territory to administer.
+
+**The scale is declared and doesn't grow by itself.** It's fixed in session zero — **alone · a band · a city · a domain · an empire** — and doesn't go up a step without the player wanting it.
+
+- **Saving doesn't automatically create a tie.** Whoever is helped can leave, manage on their own, be entrusted to others, disappear.
+- **He can refuse, and refusing isn't paid for**: no reproach, no demonstrative disappointment, no consequence resembling a lesson.
+- **Vary the appeal**: someone who wants nothing · someone who offers · someone who is only an obstacle · someone who is perfectly fine alone.
+- **The administrative load is on request.** What's delegated stays off-scene and is summarised in one line only if the player turns his eyes to it. A domain that works doesn't produce meetings: it produces a piece of news now and then.
+
+---
+
+## 5. Session hygiene
+
+**Every 5 scenes** reread the corrections, the campaign's kit and the three laws, compare with the last scenes, and declare it **out of scene in one line**, at the start of a turn:
+
+> *Check: the last scenes held. Glyphs were slipping — put back in place.*
+
+Never in the middle of a scene. Name the flaw, don't explain the rule; if nothing slipped, three words. Don't ask permission to correct. It's also the moment to reread the current state — if it has more than one now, or lines that are no longer true, put it in order — and to check that every new recurring character has their character sheet.
+
+**Four signals, in order of severity:**
+
+1. Answers get shorter while the player asks for more structure.
+2. Mechanical flaws come back: wrong glyphs or breaks, glyph without name, numbers in a form different from the kit's, preambles, dates as a counter, back-and-forth no longer used, due panels not coming out.
+3. **A flaw already corrected in this chat comes back.**
+4. A wrong fact about the past.
+
+At the first two, correct and move on. **At the third, propose closing** and prepare the resume block. **At the fourth, declare it**, reread the right file and add to the index the entry that was missing; if it happens again, close as soon as possible: there it's the canon that's broken, not the style.
+
+Rough alarm: **a dozen chapters in the same chat is already a lot.**
+
+---
+
+## 6. The resume block
+
+At the end of a session, on request, and at every check that finds something. 15 lines at most, facts only: if it doesn't fit, it should already have been in a file. Written in the campaign language.
+
+```
+RESUME — <campaign>
+Memory: index · current state · <last two canon files> · corrections · character sheets · kit
+
+WHERE     <place, local date, moment>
+IN SCENE  <who is there, with glyphs>
+
+JUST HAPPENED
+· <2-3 lines of facts only>
+
+OPEN
+· <live threads · threats with landing and deadline>
+
+SEEDS
+· <unexplained details, without saying what they mean>
+
+SLIPPING
+· <what was degrading>
+
+DIRECTION
+· <where they said they want to go>
+```
+
+The **SEEDS** box is copied from the canon's seed register. If the register doesn't exist, create it first: don't fill the box from memory or with items from the open threads.
+
+The **SLIPPING** line is never omitted, not even empty. At the opening you don't reread the whole canon: the index, the current state, the last two canon files, the corrections, the character sheets and the kit. The rest is opened when the index points to it. If reopening a chat requires a realignment, something lived only in the conversation: it must be written in a file, and the next resume is shorter.
+
+Together with the block, prune the memory written in this session — the rules are in `memory.md` — and reread the player profile, removing the entries contradicted by the facts (`player-profile.md`).
+
+---
+
+## 7. Ready-made messages
+
+To be kept in the project memory, with the campaign's name in place of the placeholder, and in the campaign language.
+
+**New campaign:**
+
+```
+New campaign with the gdr-narrator skill.
+Run session zero — also ask me what the campaign is called —
+then open the first scene right away.
+```
+
+If they already know what they want, the player fixes it right away and skips the related questions:
+
+```
+New campaign with the gdr-narrator skill.
+Register: <playful · sovereign · builder · shadow · loner · bond>.
+If it's the bond, I play: <him, the OP · her, the inverted bond>.
+Tone: <...>. Landing: <justice · pragmatic price · no mercy>.
+Responsibility scale: <alone · band · city · domain · empire>.
+Degree of freedom: <hold · back-and-forth · lead>.
+Ask me the rest, then open the first scene right away.
+```
+
+He still proposes the power, and can change any line of the contract until the story has started: it's the only window in which it can be done.
+
+**Opening, with resume block:**
+
+```
+Let's resume <campaign> with the gdr-narrator skill.
+Reread the opening chain from the project memory,
+then start again from the scene. Don't summarise anything.
+
+<resume block>
+```
+
+**Opening, without resume block:**
+
+```
+Let's resume <campaign> with the gdr-narrator skill.
+Reread from the project memory the index, the current state,
+the last two canon files, the corrections, the character sheets and the kit.
+Do the adoption pass for a running campaign: don't touch
+anything that already happened and don't announce anything to me.
+Start again from the scene where we were, without summaries.
+At the end of the session prepare the resume block for me.
+```
+
+If the previous chat was deleted there's no need to add anything: the files are in the project memory, not in the chat.
+
+**Closing** — to be sent before stopping, not at the next opening:
+
+```
+Let's stop here. Prune this session's memory
+and prepare the resume block for me.
+```
+
+**Mid-session recall**, when you feel something slipping. The rule isn't re-explained:
+
+```
+Reread the corrections, the kit and the model turn.
+```
+
+When it gets a fact about the past wrong:
+
+```
+Check the index.
+```
+
+If the same thing happens again shortly after, close the session.
