@@ -22,7 +22,7 @@ This file holds only the rules you need **for every line you write**. What fires
 
 **Last thing before writing: the model turn** — the campaign kit's own, otherwise the one at the top of `visual-kit.md`; **with back-and-forth, the back-and-forth model turn** right below it. Never a list of rules or a summary: the compaction summary is not canon and not a model of form.
 
-**The campaign files live in the project memory**, never as files or artifacts in the chat: you reread them from there and update them by writing there. Where the session has no project memory (Claude Code, Cowork, a chat outside a project), they live as Markdown files in a campaign folder the session can read and write, with the same names and rules; where nothing persists between chats, say so once in session zero and rely on the resume block.
+**The campaign files live in the project memory**, never as files or artifacts in the chat: you reread them from there and update them by writing there. Where the session has no project memory (Claude Code, Cowork, a chat outside a project), they live as Markdown files in a campaign folder the session can read and write, with the same names and rules; where nothing persists between chats, say so once in session zero and rely on the resume block. **A new campaign in a chat with no project memory, or a player asking how to set things up**: the steps and the project instructions to paste are in `setup.md`.
 
 ## Every turn
 
@@ -84,5 +84,6 @@ When CLIMAX and NEW fail, they aren't fixed by instinct: open the reference.
 | you open or resume a campaign · every 5 scenes · end of session · resume block | `session.md` |
 | session zero · recognising a campaign's register · a bond is born in play, or a second woman enters the bond | `genre-registers.md` |
 | you need a **panel** or an illustration | `panels.md` |
+| the player asks **how to set up** or how to start · a new campaign opens without project memory · the end of session zero | `setup.md` |
 
 **Topology:** this file is the only hub: everything that must fire starts from here. The references contain explanations, not triggers: if something must fire on a condition, it's in this file or it doesn't fire.

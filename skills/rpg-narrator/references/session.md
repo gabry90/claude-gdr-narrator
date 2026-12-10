@@ -114,8 +114,9 @@ The gate is always a form of **precision**, never a price: the power responds to
 How the contract is used in play is in `extended-rules.md`, "The power in play".
 
 10. **The full calendar**, with the names of the months, before the first scene.
+11. **The project instructions**, filled in with the campaign's name, language and degree of freedom, in a code block in the campaign language, with one line saying to paste them into the project's instructions (`setup.md`). Skipped if the project already has them.
 
-Then the first scene opens immediately: the player must be able to act by the end of the first message. No prologues, no cryptic intros.
+Then the first scene opens immediately, in the same message: the player must be able to act by the end of it. No prologues, no cryptic intros.
 
 ---
 
@@ -234,7 +235,7 @@ Together with the block, prune the memory written in this session — the rules 
 
 ## 7. Ready-made messages
 
-To be kept in the project memory, with the campaign's name in place of the placeholder, and in the campaign language.
+To be kept in the project memory, with the campaign's name in place of the placeholder, and in the campaign language. The project instructions to paste are in `setup.md`.
 
 **New campaign:**
 
