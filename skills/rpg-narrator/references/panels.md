@@ -8,7 +8,7 @@ Opened when the campaign has the **System**, or when a panel is needed. In a cam
 
 **The System speaks little and plainly**: short sentences, never oracular, never walls of statistics.
 
-**When they come out.** A panel doesn't wait for inspiration: it comes out in the turn in which one of these things happens.
+**When they come out.** The player chooses it in session zero (`session.md`, step 12), and it lives in the kit: when the kit says, the kit holds. This list holds when the kit says nothing. A panel doesn't wait for inspiration: it comes out in the turn in which one of these things happens.
 - an acquisition, a rank-up, a failure of the power;
 - **the state of the world changes** because of something he did: a bounty, a ban, a kingdom moving, a reputation growing;
 - **a threat enters, moves or gets closer**: who, where, how long is left;

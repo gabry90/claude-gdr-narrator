@@ -14,8 +14,6 @@ SCENES THEY SEEK
 WHAT BORES THEM
 ```
 
-In the campaign language: COSTANTE, RICORRENTE, UNA VOLTA, SCENE CHE CERCA, COSA LO ANNOIA in an Italian campaign.
-
 Every entry **rests on a fact that happened**, not on an impression: *"asked for the exact requirements before starting"*, not *"is methodical"*.
 
 **The profile states the grammar, not the content**: which kinds of scene and dynamics work with them, **not a warehouse of characters**. In a new campaign the origin, wound and distinctive mark of the previous protagonist aren't reused — nor the trade, the founding trauma, the signature trait or the way she was found. If in the previous campaign she was merchandise with a number instead of a name, that premise is **burned**: it doesn't come back, neither identical nor disguised. The signal is the player saying *she's another <name of the previous character>*: then you don't adjust the prose, **you change who she is**. And the strongest difference is structural, not aesthetic: if the previous one was hunted for **what she was**, this one is hunted for **what she did or knows**, and vice versa. Changing the reason for the hunt changes everything else by itself.

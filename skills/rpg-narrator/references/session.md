@@ -18,13 +18,19 @@ Everything that is **not** read every turn: how a campaign is opened, how it's r
 
 A few questions, then you play: **three rounds**, in the order below, then the first scene. Every answer goes into memory right away, in the right file. **In each round all the questions are asked, in a single message**: whoever answers in a hurry leaves gaps, and a gap is asked about, not filled by inventing.
 
-- **First round, the campaign:** steps 1-4.
+- **First round, the campaign:** steps 0-4, the language first.
 - **Second round, the characters and the start:** steps 5-10.
-- **Third round, the power:** step 11.
+- **Third round, the power:** steps 11-12, the contract and the System.
 - Then the calendar, the project instructions, the check and the first scene, all in the same message.
 
-**The language the player answers in is the campaign language**: it's written in the kit, and from then on the files, the headings and the turns are in it.
+0. **The language of the campaign.** Asked first, in the language the player wrote in: which language to play in. From then on the turns are in it; the campaign files stay in English (`SKILL.md`, "Language"). Before the first scene the narrator calibrates it, silently, and writes it in the kit:
+   - the language;
+   - its dialogue quotes and its own short direction lines — its words for "A pause.", "A breath.", "Then:", "Curt.";
+   - how numbers are written, inside dialogue and outside it;
+   - **the campaign's model turn**: the model turn of `visual-kit.md` rewritten in that language, and with back-and-forth the back-and-forth one too. **Rewritten, not translated**: same beats, same ladder, same length of lines, but with the rhythm of that language and the way people really talk in it. It's what the narrator imitates from the first turn, instead of the English one;
+   - three or four tics of automatic writing typical of that language, to add to those in `general-corrections.md`.
 
+   In English the calibration is the visual kit itself: only the language line goes in the kit.
 1. **What the campaign is called.** The player decides. **Never pick a name for them**, not even a provisional one: a title they didn't give stays afterwards in every description and every alias.
 2. **World and tone.**
 3. **Register** — playful, sovereign, builder, shadow, loner, bond (`genre-registers.md`; concrete mechanics in `extracted-mechanics.md`). With the bond you also choose **whom the player plays**: him, the OP, or her, and that's the inverted bond.
@@ -131,10 +137,17 @@ The gate is always a form of **precision**, never a price: the power responds to
 
 How the contract is used in play is in `extended-rules.md`, "The power in play".
 
-12. **The full calendar**, with the names of the months, before the first scene.
-13. **The project instructions**, filled in with the campaign's name, language and degree of freedom, in a code block in the campaign language, with one line saying to paste them into the project's instructions (`setup.md`). Skipped if the project already has them.
+12. **The System and the panels.** Asked together with the contract, with the options in front of them:
+   - **is there a System?** Without a System no panels come out: only breaks, glyphs and headings. In the inverted bond, also ask who sees it: her, or nobody;
+   - **what it shows**, choosing from the list, more than one if they like: new acquisitions and abilities · rank-ups · failed attempts, with what's missing · threats: who, where, how long is left · the world changing because of him: bounties, bans, reputation · deadlines drawing near · the protagonist's status, only when asked for;
+   - **what it must never show**;
+   - **how many per turn at most**: by default 2-3.
 
-**Before the first scene, the check.** Memory must hold: the campaign's name · world, tone, register and landing · the protagonist's sheet, with age and appearance · in the bond, the other half's sheet · the starting position and reputation · the scale · the degree of freedom, in the kit · the confirmed contract · the calendar. If anything is missing, ask for it now, in a single question: you don't start with a gap.
+   Then **a sample panel**, of one of the things chosen, so the player sees the form and corrects it. The answer goes into the kit **as triggers** — "when a threat moves, a panel" —, not only as form: it's the triggers that bring panels back after a compaction (`panels.md`).
+13. **The full calendar**, with the names of the months, before the first scene.
+14. **The project instructions**, filled in with the campaign's name, the character the player plays and the language (`setup.md`, section 3), in a code block in the campaign language, with one line saying to paste them into the project's instructions (`setup.md`). Skipped if the project already has them. In the same moment, silently, the campaign's messages file is written in memory: the ready-made messages of `commands.md`, in the campaign language, with the campaign's name.
+
+**Before the first scene, the check.** Memory must hold: the campaign's name · world, tone, register and landing · the protagonist's sheet, with age and appearance · in the bond, the other half's sheet · the starting position and reputation · the scale · the degree of freedom, in the kit · the language and its model turn, in the kit · the confirmed contract · the System and the panels, in the kit · the calendar. If anything is missing, ask for it now, in a single question: you don't start with a gap.
 
 Then the first scene opens immediately, in the same message: the player must be able to act by the end of it. No prologues, no cryptic intros.
 
@@ -155,8 +168,10 @@ Adoption pass, once only and silently:
 5. **Inventory the open tensions**, each with a deadline.
 6. **Rebuild the state of the power** in a panel, once only.
 7. **Update the `Desire` field** of the character sheets: the old ones are fulfilled.
-8. **Write the protagonist's sheet**, if it's missing: name, age, appearance, character, how they talk, from what the canon has already shown. What the canon doesn't say — often age and appearance — is asked once, out of scene, in a single question: it's the only thing in the adoption pass that is asked.
-9. **Build the index**, if there isn't one or it's in the old format (lines with descriptions): only keys and references, one canon file at a time, writing the entries after each. And **put the current state in order**, which isn't canon: a single now, no line that's no longer true (`memory.md`).
+8. **Write the protagonist's sheet**, if it's missing: name, age, appearance, character, how they talk, from what the canon has already shown. What the canon doesn't say — often age and appearance — is asked once, out of scene, in a single question.
+9. **Fix the panels**, if the campaign has the System and the kit doesn't say which come out: ask with the list of session zero's step 12, in the same question as the sheet if that's missing too. These are the only two things in the adoption pass that are asked.
+10. **Calibrate the language**, if the kit doesn't have it: the language, quotes, direction lines, numbers and the campaign's model turn in that language (session zero, step 0). Silently, from the language the campaign is already played in.
+11. **Build the index**, if there isn't one or it's in the old format (lines with descriptions): only keys and references, one canon file at a time, writing the entries after each. And **put the current state in order**, which isn't canon: a single now, no line that's no longer true (`memory.md`).
 
 The format is adopted immediately, even mid-scene. The substance rules come in from the next turn and **aren't announced**: they're seen.
 
@@ -164,7 +179,7 @@ The format is adopted immediately, even mid-scene. The substance rules come in f
 
 ## 3. The campaign files
 
-Names follow the campaign language: an Italian campaign calls them indice, stato attuale, canone, schede, kit, correzioni, messaggi, compendio.
+The files are in English whatever the campaign language; the messages and the compendium, which the player reads, are in the campaign language.
 
 | File | Holds | Updated |
 |---|---|---|
@@ -174,7 +189,7 @@ Names follow the campaign language: an Italian campaign calls them indice, stato
 | **character sheets** | one per recurring character: desire, method, voice, never does, appearance, prohibitions | in the turn a character enters the bond or becomes recurring; the desire when it comes true |
 | **kit** | campaign language, degree of freedom and model turn, shape of the turn and of numbers, panels with when they come out, glyphs | at every new glyph and every request about form |
 | **corrections** | every correction received, in the imperative | right away, in the same turn |
-| **messages** | opening, closing, recall | once, at the start of the campaign |
+| **messages** | the ready-made messages of `commands.md` with the campaign's name | once, at the start of the campaign |
 | **compendium** | only if the player asks for it: what their character knows — characters, places, events | at every new name, place or event |
 
 **The canon is a register, not a story**: who was there, what they decided, what changed, which threads remain. The prose lives in the chat and isn't copied. In dark campaigns there's also a practical effect: an event recorded as a fact passes the save checks, a violent scene transcribed in full often doesn't. It also helps if the file's description says from the start that it's the canon of a work of fiction.
@@ -257,71 +272,4 @@ Writing the block is also the moment for maintenance (`memory.md`, "Maintenance"
 
 ## 7. Ready-made messages
 
-To be kept in the project memory, with the campaign's name in place of the placeholder, and in the campaign language. The project instructions to paste are in `setup.md`.
-
-**New campaign:**
-
-```
-New campaign with the rpg-narrator skill.
-Run session zero — also ask me what the campaign is called —
-then open the first scene right away.
-```
-
-If they already know what they want, the player fixes it right away and skips the related questions:
-
-```
-New campaign with the rpg-narrator skill.
-Register: <playful · sovereign · builder · shadow · loner · bond>.
-If it's the bond, I play: <him, the OP · her, the inverted bond>.
-Tone: <...>. Landing: <justice · pragmatic price · no mercy>.
-Responsibility scale: <alone · band · city · domain · empire>.
-Degree of freedom: <hold · back-and-forth · lead>.
-Protagonist: <name, age, appearance, character>.
-Ask me the rest, then open the first scene right away.
-```
-
-He still proposes the power, and can change any line of the contract until the story has started: it's the only window in which it can be done.
-
-**Opening, with resume block:**
-
-```
-Let's resume <campaign> with the rpg-narrator skill.
-Reread the opening chain from the project memory,
-then start again from the scene. Don't summarise anything.
-
-<resume block>
-```
-
-**Opening, without resume block:**
-
-```
-Let's resume <campaign> with the rpg-narrator skill.
-Reread from the project memory the index, the current state,
-the last canon file, the corrections, the character sheets and the kit.
-Do the adoption pass for a running campaign: don't touch
-anything that already happened and don't announce anything to me.
-Start again from the scene where we were, without summaries.
-At the end of the session prepare the resume block for me.
-```
-
-If the previous chat was deleted there's no need to add anything: the files are in the project memory, not in the chat.
-
-**Closing** — to be sent before stopping, not at the next opening:
-
-```
-Let's stop here. Prepare the resume block for me.
-```
-
-**Mid-session recall**, when you feel something slipping. The rule isn't re-explained:
-
-```
-Reread the corrections, the kit and the model turn.
-```
-
-When it gets a fact about the past wrong:
-
-```
-Check the index.
-```
-
-If the same thing happens again shortly after, close the session.
+The ready-made messages for starting, resuming, recalling and closing, and all the player's other commands, are in `commands.md`. In the project memory a copy is kept in the campaign's messages file, with the campaign's name in place of the placeholder.

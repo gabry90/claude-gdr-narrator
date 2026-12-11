@@ -4,7 +4,7 @@
 
 **If the campaign has its own kit, that one wins**: turn numbers, glyphs, closings, the form of numbers, dialogue quotes and direction lines are calibrated there.
 
-**The examples are in English only as models of form.** In another language, rewrite them the way that language does it: its dialogue quotes, its short direction lines ("Una pausa.", "Un respiro."), its rhythm. Never translate the English wording word by word.
+**The examples are in English only as models of form.** In another language, rewrite them the way that language does it: its dialogue quotes, its own short direction lines for "A pause." and "A breath.", its rhythm. Never translate the English wording word by word. Session zero does this once: it rewrites the model turns in the campaign language and puts them in the kit (`session.md`, step 0), and from then on those are the ones to imitate.
 
 ## Contents
 
@@ -155,7 +155,7 @@ The number of beats **is not a quota to fill**: if there's no material for a bea
 
 ### How a line of dialogue is written
 
-- The line sits on its own row: **glyph, name, dash, the campaign language's dialogue quotes** — `❖ Name — "The line."` in English, `❖ Nome — «La battuta.»` in Italian. The glyph never replaces the name: `❖ — "The line."` is wrong, even after a hundred turns and after a compaction.
+- The line sits on its own row: **glyph, name, dash, the campaign language's dialogue quotes** — `❖ Name — "The line."` in English, and in any other language that language's own quotes. The glyph never replaces the name: `❖ — "The line."` is wrong, even after a hundred turns and after a compaction.
 - Between one line and the next, **very short direction lines**, two or three words, each on its own row: *A pause. · A breath. · Then: · Sharp. · Flat. · Curt.* — in the campaign's language.
 - **The same person speaks several times in a row**, broken up by those lines. Their lines aren't merged into a single block.
 - Before something that weighs, a pause: **silence is written too**.

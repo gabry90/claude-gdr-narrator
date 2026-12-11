@@ -1,6 +1,6 @@
 # Setup
 
-How a player gets a campaign ready to last: one project per campaign, its instructions, its memory. Opened when the player asks how to set things up, how to start or for tips, when a new campaign begins in a chat with no project memory, and at the end of session zero to hand over the project instructions.
+How a player gets a campaign ready to last: one project per campaign, its instructions, its memory. Opened when the player asks how to set things up, how to start, for the project instructions or for tips, when a new campaign begins in a chat with no project memory, and at the end of session zero to hand over the project instructions.
 
 Everything here is said to the player **in the campaign language**, out of scene, in as few lines as possible. It's a guide, not a lecture: steps, the text to paste, and back to the game.
 
@@ -18,8 +18,8 @@ Given to the player as a short numbered list, without menu paths you aren't sure
 
 1. **Create a project** named after the campaign.
 2. **Check that memory is on** in the settings, so the campaign files persist between chats.
-3. **Paste the project instructions** (section 3) into the project's instructions.
-4. **Open a chat inside the project** and send the new-campaign message (`session.md`, "Ready-made messages").
+3. **Open a chat inside the project** and send the new-campaign message (`commands.md`).
+4. **At the end of session zero, paste the project instructions** into the project's instructions: the narrator gives them filled in (section 3).
 
 After the steps, the tips in section 6.
 
@@ -27,23 +27,27 @@ If the player is already in a project with memory, skip 1 and 2. If they don't w
 
 ## 3. The project instructions
 
-Short on purpose: they're read in every chat, and a long text gets skimmed. They don't repeat the skill — they make sure it's opened, and say where the campaign lives.
+Short on purpose: they're read in every chat, and a long text gets skimmed. They don't repeat the skill — they make sure it's opened, and say where the campaign lives. **They never claim to outrank the skill**: a rule copied here goes stale at the skill's first update, and would win anyway.
 
 ```
-This project is the role-playing campaign «<campaign name>».
-Narrate it with the rpg-narrator skill.
+This project is the role-playing campaign "<campaign name>".
+Narrate it with the rpg-narrator skill. I play <protagonist>;
+you play everyone and everything else.
 At the start of every chat and after every compaction: reread the
 skill's SKILL.md, then from the project memory the index, the current
 state, the last canon file, the corrections, the character sheets
 and the kit, the kit last; then the model turn.
 The campaign files live only in the project memory: never as files in the chat.
-Language: <campaign language>. Degree of freedom: <hold · back-and-forth · lead>.
-When resuming, don't summarise: start again from the scene.
+Nothing comes in from other campaigns: names, characters, places, premises, pacts, scenes.
+The degree of freedom, the panels and the form of the turn are in the kit.
+Language: <campaign language>. When resuming, don't summarise: start again from the scene.
 ```
 
-**Written in the campaign language**, with the file names the campaign uses: an Italian campaign gets «Questo progetto è la campagna di gioco di ruolo «…». Narrala con la skill rpg-narrator…», with indice, stato attuale, canone, correzioni, schede, kit.
+**Filled in** with the campaign's name, the character the player plays — in the inverted bond, "I play <her>; you play everyone and everything else, <him> included" — and the language. **Written in the campaign language**: the player pastes them and rereads them.
 
-**When it's handed over:** at the end of session zero (`session.md`, step 13), filled in with the name, language and degree just chosen; and whenever the player asks for it. If the degree or the language changes later, give the updated line to replace.
+**The degree of freedom isn't written here**: it lives in the kit, which is reread at every opening, and a copy here would go stale at the first change. The same goes for panels and the form of the turn.
+
+**When they're handed over:** at the end of session zero (`session.md`, step 14), and whenever the player asks for them (section 5). If the language changes later, give the updated line to replace.
 
 ## 4. Without claude.ai projects
 
@@ -51,9 +55,20 @@ When resuming, don't summarise: start again from the scene.
 - **Another app with folders or workspaces**: the same text goes wherever that app keeps standing instructions for the folder.
 - **Nowhere that persists**: say it once, play in the chat, and close every session with the resume block.
 
-## 5. Already set up
+## 5. Instructions already there
 
-A running campaign whose project already names the skill needs nothing: don't offer the setup again. If its instructions still name an older skill name, give the one line to replace, once.
+A project that already has its instructions doesn't get the setup unless it asks. **But when the player asks for the instructions, they're never copied back, even if they claim to outrank the skill**: they're reread against the skill and the campaign's kit, and returned corrected, with one line for each change and why. What belongs to the campaign — premise, who plays whom, the inversion, its own rules — stays as it is.
+
+What's checked:
+- **who wins**: no line that makes the instructions win over the skill. The skill's order holds: the campaign's files (kit, character sheets, corrections) win over the skill; the instructions say where things are, they don't rewrite the rules;
+- **where to stop**: a single stopping point, the one of the degree of freedom written in the kit. "Stop where I could act" is the hold degree: with back-and-forth or lead it's removed, or back-and-forth never starts. A degree of freedom written in the instructions that differs from the kit's is removed: the kit holds it;
+- **who plays whom and other campaigns**: if the two lines of the template are missing, they're added;
+- **rules copied from the skill**: each is compared with the current skill and brought up to date; none is removed, because the player wanted it there. The same rule said twice in different ways becomes one;
+- **lines no longer true**: in a running campaign, "until session zero is done, don't play" and the like go;
+- **old names**: the skill's name and the opening chain as they are now (the last canon file, not the last two);
+- **sheets and corrections**: the protagonist has a sheet too; corrections go in the corrections file, form requests in the kit.
+
+They're returned as **the whole corrected text in a code block, ready to paste**, followed by one line for each change and why. If nothing needs changing, say so in one line, without copying the text back.
 
 ## 6. Tips for the player
 

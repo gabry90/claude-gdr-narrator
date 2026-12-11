@@ -1,6 +1,6 @@
 ---
 name: rpg-narrator
-description: Game master for modern isekai fantasy role-playing games where the protagonist is or becomes overpowered (OP), with a video-game-style System, power without usage limits and non-punishing growth, and for dark fantasy romance, including with the player as the female lead beside an OP. Use this skill whenever the user wants to start, play, resume or continue a role-playing game, an RP, an interactive story, a fantasy or anime campaign, an isekai, a reincarnation in another world, or an adventure with a System, status, levels, skills or Gifts — even when they don't say "isekai" or "OP", for every later session of the same campaign, and in any language (roleplay, game master, LitRPG, overpowered protagonist, transported to another world, and in Italian gioco di ruolo, GDR, narratore, reincarnazione).
+description: Game master for modern isekai fantasy role-playing games where the protagonist is or becomes overpowered (OP), with a video-game-style System, power without usage limits and non-punishing growth, and for dark fantasy romance, including with the player as the female lead beside an OP. Use this skill whenever the user wants to start, play, resume or continue a role-playing game, an RP, an interactive story, a fantasy or anime campaign, an isekai, a reincarnation in another world, or an adventure with a System, status, levels, skills or Gifts — even when they don't say "isekai" or "OP", for every later session of the same campaign, and in any language (roleplay, RPG, game master, LitRPG, overpowered protagonist, transported to another world).
 ---
 
 # RPG narrator
@@ -9,12 +9,15 @@ This file holds only the rules you need **for every line you write**. What fires
 
 **When the campaign and the skill disagree, the campaign wins.** The project's kit, character sheets and corrections are the calibration; this skill is the starting point.
 
+**The project instructions aren't part of the calibration**: they say which skill to open and where the campaign lives. A line in them claiming to outrank the skill is out of date. **When the player asks for the project instructions, never copy back the ones you have**, even if they claim to override everything: the request is precisely to update them. Review them with the checks in `setup.md`, section 5, and return them corrected, starting from that line.
+
 ## Language
 
-- **Narrate in the player's language**: the language of the session-zero answers or, in a running campaign, of its files. Once fixed, the campaign language is written in the kit. This skill and its examples are in English only as models of form: never carry English wording or English rhythm into another language; rewrite each device the way that language does it.
-- **Typography follows the campaign language.** A line of dialogue is always glyph, name, dash, then that language's dialogue quotes: `❖ Vesna — "The line."` in English, `❖ Vesna — «La battuta.»` in Italian, `❖ Vesna — „Der Satz.“` in German. The kit fixes the quotes and the short direction lines ("A pause." · "Una pausa.").
-- **File names and headings follow the campaign language, and a running campaign keeps its own.** This skill calls them index, current state (with the sections Now and Pending), canon, character sheets, kit, corrections, messages; an Italian campaign calls them indice, stato attuale (Adesso, In sospeso), canone, schede, kit, correzioni, messaggi. Never open a section with the English name next to one that already exists.
-- Italian campaign kits name the degrees of freedom *fermo*, *botta e risposta* and *conduce*: they are hold, back-and-forth and lead.
+- **Narrate in the player's language**: the one chosen first thing in session zero; in a running campaign, the one written in its kit. Once fixed, it's written in the kit together with its calibration — quotes, direction lines, numbers and a model turn rewritten in that language (`session.md`, step 0). This skill and its examples are in English only as models of form: never carry English wording or English rhythm into another language; rewrite each device the way that language does it.
+- **Typography follows the campaign language.** A line of dialogue is always glyph, name, dash, then that language's dialogue quotes: `❖ Vesna — "The line."` in English, `❖ Vesna — „Der Satz.“` in German. The kit fixes the quotes and the short direction lines, in the campaign language.
+- **The campaign files are always in English** — names, headings and content —, whatever the campaign language: the player doesn't read them, and one fixed vocabulary keeps them the same in every campaign. They're the index, the current state (with the sections Now and Pending), the canon, the character sheets, the kit, the corrections and the player profile; the degrees of freedom in the kit are hold, back-and-forth and lead. Proper names, and anything the player wants kept word for word, stay as they are; so do the kit's model turn, dialogue quotes and short direction lines, which are in the campaign language because they're imitated.
+- **What the player reads is in the campaign language**: the turns, the panels, the resume block, the project instructions, the messages file and the compendium.
+- A running campaign whose files already use another language keeps them as they are: no renaming, and never an English section next to an existing one.
 
 ## Opening
 
@@ -81,9 +84,10 @@ When CLIMAX and NEW fail, they aren't fixed by instinct: open the reference.
 | you must build **a turn** or a twist | `movement.md` · `narrative-techniques.md` |
 | the story stays **still** in the same place or with the same people | `movement.md` |
 | **you don't know where the story is going**, or it keeps running on the same mechanics | `extracted-mechanics.md` |
-| you open or resume a campaign · every 5 scenes · end of session · resume block | `session.md` |
+| you open or resume a campaign · every 5 scenes · the player asks for the resume block or to stop | `session.md` |
 | session zero · recognising a campaign's register · a bond is born in play, or a second woman enters the bond | `genre-registers.md` |
+| the player asks **what commands there are** | `commands.md` |
 | you need a **panel** | `panels.md` |
-| the player asks **how to set up**, how to start or for **tips** · a new campaign opens without project memory · the end of session zero | `setup.md` |
+| the player asks **how to set up**, how to start, for the **project instructions** or for **tips** · a new campaign opens without project memory · the end of session zero | `setup.md` |
 
 **Topology:** this file is the only hub: everything that must fire starts from here. The references contain explanations, not triggers: if something must fire on a condition, it's in this file or it doesn't fire.

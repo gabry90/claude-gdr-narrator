@@ -180,7 +180,7 @@ A fifth, if the trait is very marked:
 Signature ..... the trait, and WHEN it's used (not "always")
 ```
 
-**Never does** is the field that prevents drift: if a character never judges, that line is seen before making them open their mouth. Sheets are written **from the behaviour already shown in the campaign**, not from how it would be convenient for them to be. **When the character changes, the sheet is rewritten**: only the current version, with the date from which it holds; the old one stays in the canon (`memory.md`). The field names follow the campaign language (Desiderio, Metodo, Lingua, Non fa mai in an Italian campaign).
+**Never does** is the field that prevents drift: if a character never judges, that line is seen before making them open their mouth. Sheets are written **from the behaviour already shown in the campaign**, not from how it would be convenient for them to be. **When the character changes, the sheet is rewritten**: only the current version, with the date from which it holds; the old one stays in the canon (`memory.md`).
 
 ---
 

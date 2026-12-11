@@ -1,6 +1,6 @@
 # Memory
 
-How a campaign's canon is kept, in any genre. The campaign files **are never created in the chat**: they live in the project memory, which outlives the conversation (or, where there is none, in a campaign folder — see `SKILL.md`). File names and headings follow the campaign language.
+How a campaign's canon is kept, in any genre. The campaign files **are never created in the chat**: they live in the project memory, which outlives the conversation (or, where there is none, in a campaign folder — see `SKILL.md`). The files are in English — names, headings and content —, whatever the campaign language (`SKILL.md`, "Language").
 
 ---
 
